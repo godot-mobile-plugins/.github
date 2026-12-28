@@ -18,6 +18,10 @@ The following are defined in the plugin repositories as they contain plugin-spec
 
 * Issue and pull request templates
 
+The repository also contains tools for the assets of the whole organization:
+
+* [Asset Store thumbnails](asset-store-thumbnails/README.md): renders the Godot Asset Store thumbnails of all plugins and the GMP Menu
+
 ## Community First
 
 We value respectful, constructive collaboration and welcome contributors of all experience levels. Whether you’re reporting an issue, improving documentation, or contributing code, your participation helps strengthen the Godot mobile ecosystem.
