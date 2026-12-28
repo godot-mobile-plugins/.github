@@ -4,3 +4,6 @@
 
 # macOS
 .DS_Store
+
+# Thumbnails rendered by asset-store-thumbnails/render.sh
+/build/

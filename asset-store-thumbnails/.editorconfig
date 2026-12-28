@@ -1,0 +1,14 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = tab
+insert_final_newline = true
+max_line_length = 120
+trim_trailing_whitespace = true
+
+# plugins.txt has one thumbnail per line, so its lines can be longer than 120 characters
+[plugins.txt]
+max_line_length = unset
